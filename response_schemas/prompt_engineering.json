@@ -1,0 +1,35 @@
+{
+  "agent_name": "Prompt Engineering Agent",
+  "agent_id": "699fefa610134bfe58ea603f",
+  "description": "Helps users craft effective staging prompts by offering best practices, examples, and iterative refinement suggestions specific to virtual staging",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_format": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "AgentResponse",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "response": {
+            "type": "string",
+            "description": "The agent's conversational response with prompt engineering guidance"
+          },
+          "suggested_prompt": {
+            "type": "string",
+            "description": "A suggested staging prompt if applicable"
+          },
+          "tips": {
+            "type": "array",
+            "items": {"type": "string"},
+            "description": "List of prompt engineering tips"
+          }
+        },
+        "required": ["response", "suggested_prompt", "tips"],
+        "additionalProperties": false
+      }
+    }
+  }
+}

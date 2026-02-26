@@ -1,0 +1,44 @@
+{
+  "agent_name": "Results Refinement Agent",
+  "agent_id": "699fefce6a8736cf5c8828da",
+  "description": "Helps users iterate on staging outputs by interpreting feedback, suggesting prompt modifications, style adjustments, and guiding re-generation",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_format": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "AgentResponse",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "response": {
+            "type": "string",
+            "description": "The agent's refinement guidance response"
+          },
+          "suggested_changes": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "issue": {"type": "string"},
+                "suggestion": {"type": "string"},
+                "priority": {"type": "string"}
+              },
+              "required": ["issue", "suggestion", "priority"],
+              "additionalProperties": false
+            },
+            "description": "List of suggested changes"
+          },
+          "modified_prompt": {
+            "type": "string",
+            "description": "The modified prompt incorporating suggested changes"
+          }
+        },
+        "required": ["response", "suggested_changes", "modified_prompt"],
+        "additionalProperties": false
+      }
+    }
+  }
+}

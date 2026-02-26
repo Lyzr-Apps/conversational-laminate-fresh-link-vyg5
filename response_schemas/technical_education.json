@@ -1,0 +1,31 @@
+{
+  "agent_name": "Technical Education Agent",
+  "agent_id": "699fefb2612ef60afacf5048",
+  "description": "Answers questions about platform capabilities, supported formats, rendering options, and technical specifications of the LaminateAI platform",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_format": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "AgentResponse",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "response": {
+            "type": "string",
+            "description": "The agent's technical education response"
+          },
+          "related_topics": {
+            "type": "array",
+            "items": {"type": "string"},
+            "description": "Related topics the user might want to explore"
+          }
+        },
+        "required": ["response", "related_topics"],
+        "additionalProperties": false
+      }
+    }
+  }
+}

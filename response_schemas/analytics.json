@@ -1,0 +1,36 @@
+{
+  "agent_name": "Analytics Agent",
+  "agent_id": "699fefdd510416af3e2a7cc7",
+  "description": "Retrieves and explains user usage data including project counts, rendering history, credit consumption, and activity trends in conversational format",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_format": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "AgentResponse",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "response": {
+            "type": "string",
+            "description": "The agent's conversational analytics response"
+          },
+          "metrics_summary": {
+            "type": "object",
+            "properties": {
+              "projects_discussed": {"type": "string"},
+              "usage_trend": {"type": "string"},
+              "recommendations": {"type": "string"}
+            },
+            "required": ["projects_discussed", "usage_trend", "recommendations"],
+            "additionalProperties": false
+          }
+        },
+        "required": ["response", "metrics_summary"],
+        "additionalProperties": false
+      }
+    }
+  }
+}

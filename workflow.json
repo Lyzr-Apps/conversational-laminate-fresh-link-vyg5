@@ -1,0 +1,23 @@
+{
+  "nodes": [
+    {"id": "input_node", "type": "Input", "label": "User Message", "nodeCategory": "input"},
+    {"id": "manager_agent", "type": "Agent", "label": "LaminateAI Conversation Manager", "nodeCategory": "agent"},
+    {"id": "project_setup_agent", "type": "Agent", "label": "Project Setup Agent", "nodeCategory": "agent"},
+    {"id": "prompt_engineering_agent", "type": "Agent", "label": "Prompt Engineering Agent", "nodeCategory": "agent"},
+    {"id": "technical_education_agent", "type": "Agent", "label": "Technical Education Agent", "nodeCategory": "agent"},
+    {"id": "template_recommender_agent", "type": "Agent", "label": "Template Recommender Agent", "nodeCategory": "agent"},
+    {"id": "results_refinement_agent", "type": "Agent", "label": "Results Refinement Agent", "nodeCategory": "agent"},
+    {"id": "analytics_agent", "type": "Agent", "label": "Analytics Agent", "nodeCategory": "agent"},
+    {"id": "output_node", "type": "Output", "label": "Chat Response", "nodeCategory": "end"}
+  ],
+  "edges": [
+    {"source": "input_node", "target": "manager_agent"},
+    {"source": "manager_agent", "target": "project_setup_agent"},
+    {"source": "manager_agent", "target": "prompt_engineering_agent"},
+    {"source": "manager_agent", "target": "technical_education_agent"},
+    {"source": "manager_agent", "target": "template_recommender_agent"},
+    {"source": "manager_agent", "target": "results_refinement_agent"},
+    {"source": "manager_agent", "target": "analytics_agent"},
+    {"source": "manager_agent", "target": "output_node"}
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "agent_name": "Template Recommender Agent",
+  "agent_id": "699fefbf10134bfe58ea6045",
+  "description": "Recommends staging templates based on property type, room function, target market, and user preferences from the available template library",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_format": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "AgentResponse",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "response": {
+            "type": "string",
+            "description": "The agent's conversational response about templates"
+          },
+          "recommendations": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "template_name": {"type": "string"},
+                "style": {"type": "string"},
+                "best_for": {"type": "string"},
+                "rationale": {"type": "string"}
+              },
+              "required": ["template_name", "style", "best_for", "rationale"],
+              "additionalProperties": false
+            },
+            "description": "List of template recommendations"
+          }
+        },
+        "required": ["response", "recommendations"],
+        "additionalProperties": false
+      }
+    }
+  }
+}

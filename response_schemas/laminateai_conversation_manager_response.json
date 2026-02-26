@@ -1,0 +1,22 @@
+{
+  "agent_name": "LaminateAI Conversation Manager",
+  "agent_id": "699feff37bf6b852202383a3",
+  "description": "Receives all user messages, analyzes intent, routes to the appropriate specialist sub-agent, and combines responses into a coherent conversational reply",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "response": "string",
+    "routed_to": "string",
+    "follow_up_suggestions": [
+      "string"
+    ]
+  },
+  "example_response": {
+    "response": "The unified conversational response to deliver to the user",
+    "routed_to": "Which sub-agent was consulted for this response",
+    "follow_up_suggestions": [
+      "sample string"
+    ]
+  }
+}

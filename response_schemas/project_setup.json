@@ -1,0 +1,44 @@
+{
+  "agent_name": "Project Setup Agent",
+  "agent_id": "699fef983b7d3bd4ac508dc1",
+  "description": "Guides users through virtual staging project creation — collecting room type, style, dimensions, and preferences through conversational prompts",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_format": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "AgentResponse",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "response": {
+            "type": "string",
+            "description": "The agent's conversational response to the user"
+          },
+          "collected_params": {
+            "type": "object",
+            "properties": {
+              "room_type": {"type": "string"},
+              "style": {"type": "string"},
+              "dimensions": {"type": "string"},
+              "furniture_density": {"type": "string"},
+              "target_audience": {"type": "string"},
+              "color_scheme": {"type": "string"},
+              "special_requirements": {"type": "string"}
+            },
+            "required": ["room_type", "style", "dimensions", "furniture_density", "target_audience", "color_scheme", "special_requirements"],
+            "additionalProperties": false
+          },
+          "is_complete": {
+            "type": "boolean",
+            "description": "Whether all project parameters have been collected"
+          }
+        },
+        "required": ["response", "collected_params", "is_complete"],
+        "additionalProperties": false
+      }
+    }
+  }
+}

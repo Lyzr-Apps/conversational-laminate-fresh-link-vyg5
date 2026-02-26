@@ -1,0 +1,36 @@
+{
+  "agents": {
+    "manager": {
+      "name": "LaminateAI Conversation Manager",
+      "agent_id": "699feff37bf6b852202383a3"
+    },
+    "project_setup": {
+      "name": "Project Setup Agent",
+      "agent_id": "699fef983b7d3bd4ac508dc1"
+    },
+    "prompt_engineering": {
+      "name": "Prompt Engineering Agent",
+      "agent_id": "699fefa610134bfe58ea603f"
+    },
+    "technical_education": {
+      "name": "Technical Education Agent",
+      "agent_id": "699fefb2612ef60afacf5048"
+    },
+    "template_recommender": {
+      "name": "Template Recommender Agent",
+      "agent_id": "699fefbf10134bfe58ea6045"
+    },
+    "results_refinement": {
+      "name": "Results Refinement Agent",
+      "agent_id": "699fefce6a8736cf5c8828da"
+    },
+    "analytics": {
+      "name": "Analytics Agent",
+      "agent_id": "699fefdd510416af3e2a7cc7"
+    }
+  },
+  "knowledge_base": {
+    "rag_id": "699fef8000c2d274880efcb3",
+    "name": "LaminateAI Platform Knowledge Base"
+  }
+}
